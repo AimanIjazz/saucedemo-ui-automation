@@ -1,0 +1,1 @@
+[{"values":["qa"],"name":"Environment"},{"values":["https://www.saucedemo.com"],"name":"Base.URL"},{"values":["chromium"],"name":"Browser"},{"values":["True"],"name":"Headless"},{"values":["3.12.10"],"name":"Python"},{"values":["win32"],"name":"Platform"}]

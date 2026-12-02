@@ -1,0 +1,17 @@
+2026-12-02 16:40:21,399 | INFO    | uiauto.hooks | --- Scenario: Every user stored in the database gets the expected login result
+2026-12-02 16:40:21,431 | INFO    | uiauto.data.sqlite | Loaded 5 record(s) from table 'users'
+2026-12-02 16:40:21,432 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:40:21,557 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 16:40:21,671 | INFO    | uiauto.component.Header | Logging out
+2026-12-02 16:40:22,633 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:40:22,672 | INFO    | uiauto.page.LoginPage | Logging in as 'locked_out_user'
+2026-12-02 16:40:22,763 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:40:22,802 | INFO    | uiauto.page.LoginPage | Logging in as 'invalid_user'
+2026-12-02 16:40:22,872 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:40:22,906 | INFO    | uiauto.page.LoginPage | Logging in as 'performance_glitch_user'
+2026-12-02 16:40:22,987 | INFO    | uiauto.component.Header | Logging out
+2026-12-02 16:40:28,982 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:40:29,020 | INFO    | uiauto.page.LoginPage | Logging in as 'problem_user'
+2026-12-02 16:40:29,104 | INFO    | uiauto.component.Header | Logging out
+2026-12-02 16:40:30,269 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Every_user_stored_in_the_database_gets_the_expected_login_result.webm
+2026-12-02 16:40:30,269 | INFO    | uiauto.hooks | --- Result: PASSED

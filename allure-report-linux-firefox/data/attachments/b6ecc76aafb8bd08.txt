@@ -1,0 +1,5 @@
+2026-12-02 16:41:11,134 | INFO    | uiauto.hooks | --- Scenario: Login is rejected - locked out user -- @1.1 Invalid credentials
+2026-12-02 16:41:11,354 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:41:11,735 | INFO    | uiauto.page.LoginPage | Logging in as 'locked_out_user'
+2026-12-02 16:41:12,055 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_Login_is_rejected_-_locked_out_user_--__1_1_Invalid_credentials.webm
+2026-12-02 16:41:12,055 | INFO    | uiauto.hooks | --- Result: PASSED

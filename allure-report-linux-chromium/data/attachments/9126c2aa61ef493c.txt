@@ -1,0 +1,8 @@
+2026-12-02 16:39:58,758 | INFO    | uiauto.hooks | --- Scenario: Remove a product inside the cart
+2026-12-02 16:39:58,791 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:39:58,934 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 16:39:59,123 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Backpack' to cart
+2026-12-02 16:39:59,262 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Fleece Jacket' to cart
+2026-12-02 16:39:59,523 | INFO    | uiauto.page.CartPage | Removing 'Sauce Labs Backpack' from cart (cart page)
+2026-12-02 16:39:59,759 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Remove_a_product_inside_the_cart.webm
+2026-12-02 16:39:59,759 | INFO    | uiauto.hooks | --- Result: PASSED

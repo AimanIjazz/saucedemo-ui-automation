@@ -1,0 +1,5 @@
+2026-12-02 16:41:15,858 | INFO    | uiauto.hooks | --- Scenario: Catalogue shows all products
+2026-12-02 16:41:15,971 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:41:16,126 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 16:41:16,750 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Catalogue_shows_all_products.webm
+2026-12-02 16:41:16,750 | INFO    | uiauto.hooks | --- Result: PASSED

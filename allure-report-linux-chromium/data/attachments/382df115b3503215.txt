@@ -1,0 +1,5 @@
+2026-12-02 16:40:38,497 | INFO    | uiauto.hooks | --- Scenario: Successful login with valid credentials
+2026-12-02 16:40:38,535 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:40:38,736 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 16:40:39,203 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Successful_login_with_valid_credentials.webm
+2026-12-02 16:40:39,203 | INFO    | uiauto.hooks | --- Result: PASSED

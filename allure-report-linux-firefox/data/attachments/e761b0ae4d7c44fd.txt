@@ -1,0 +1,5 @@
+2026-12-02 16:40:31,084 | INFO    | uiauto.hooks | --- Scenario: Login with the "performance" user from sqlite -- @2.3 SQLite database (test_data/test_data.db)
+2026-12-02 16:40:31,325 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:40:31,690 | INFO    | uiauto.page.LoginPage | Logging in as 'performance_glitch_user'
+2026-12-02 16:40:37,140 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_Login_with_the__performance__user_from_sqlite_--__2_3_SQLite_database__test_data.webm
+2026-12-02 16:40:37,140 | INFO    | uiauto.hooks | --- Result: PASSED

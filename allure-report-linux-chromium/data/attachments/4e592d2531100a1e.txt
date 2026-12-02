@@ -1,0 +1,5 @@
+2026-12-02 16:40:30,272 | INFO    | uiauto.hooks | --- Scenario: Catalogue shows all products
+2026-12-02 16:40:30,305 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:40:30,440 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 16:40:31,088 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Catalogue_shows_all_products.webm
+2026-12-02 16:40:31,088 | INFO    | uiauto.hooks | --- Result: PASSED

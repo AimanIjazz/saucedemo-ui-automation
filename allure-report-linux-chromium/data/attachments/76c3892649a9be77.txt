@@ -1,0 +1,6 @@
+2026-12-02 16:39:59,760 | INFO    | uiauto.hooks | --- Scenario: Continue shopping keeps the cart
+2026-12-02 16:39:59,796 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:39:59,928 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 16:40:00,162 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Bike Light' to cart
+2026-12-02 16:40:00,851 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Continue_shopping_keeps_the_cart.webm
+2026-12-02 16:40:00,851 | INFO    | uiauto.hooks | --- Result: PASSED

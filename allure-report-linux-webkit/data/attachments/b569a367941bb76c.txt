@@ -1,0 +1,5 @@
+2026-12-02 16:41:22,320 | INFO    | uiauto.hooks | --- Scenario: Find products by keyword "jacket" -- @1.3 
+2026-12-02 16:41:22,440 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:41:22,611 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 16:41:23,305 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Find_products_by_keyword__jacket__--__1_3_.webm
+2026-12-02 16:41:23,305 | INFO    | uiauto.hooks | --- Result: PASSED

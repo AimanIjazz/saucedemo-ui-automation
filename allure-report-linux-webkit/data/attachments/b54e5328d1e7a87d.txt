@@ -1,0 +1,8 @@
+2026-12-02 16:40:45,177 | INFO    | uiauto.hooks | --- Scenario: Checkout form validation - missing first name -- @1.1 
+2026-12-02 16:40:45,303 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 16:40:45,404 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 16:40:45,707 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Backpack' to cart
+2026-12-02 16:40:45,759 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Bike Light' to cart
+2026-12-02 16:40:46,081 | INFO    | uiauto.page.CheckoutInformationPage | Filling checkout form:  Raza, 54000
+2026-12-02 16:40:46,519 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Checkout_form_validation_-_missing_first_name_--__1_1_.webm
+2026-12-02 16:40:46,519 | INFO    | uiauto.hooks | --- Result: PASSED
