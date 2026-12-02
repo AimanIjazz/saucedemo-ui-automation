@@ -1,0 +1,42 @@
+name: Allure report
+description: Generate an Allure HTML report and upload results, report and Playwright traces as artifacts
+inputs:
+  name:
+    description: Suffix for the artifact names (e.g. linux-chromium)
+    required: true
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-java@v4
+      with:
+        distribution: temurin
+        java-version: "17"
+    - uses: actions/setup-node@v4
+      with:
+        node-version: "20"
+    - name: Install Allure CLI
+      shell: bash
+      run: npm install -g allure-commandline
+    - name: Generate report
+      shell: bash
+      run: |
+        if [ -d reports/allure-results ]; then
+          allure generate reports/allure-results -o reports/allure-report --clean
+        else
+          echo "No allure-results found"; mkdir -p reports/allure-report
+        fi
+    - uses: actions/upload-artifact@v4
+      with:
+        name: allure-results-${{ inputs.name }}
+        path: reports/allure-results
+        if-no-files-found: ignore
+    - uses: actions/upload-artifact@v4
+      with:
+        name: allure-report-${{ inputs.name }}
+        path: reports/allure-report
+        if-no-files-found: ignore
+    - uses: actions/upload-artifact@v4
+      with:
+        name: traces-${{ inputs.name }}
+        path: reports/artifacts
+        if-no-files-found: ignore
