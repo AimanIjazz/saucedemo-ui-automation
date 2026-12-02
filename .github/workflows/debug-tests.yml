@@ -1,1 +1,34 @@
+name: Debug CI
 
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run everything and capture output
+        shell: bash
+        run: |
+          set +e
+          {
+            echo "### python"; python --version
+            echo "### pip install"; pip install -r requirements.txt 2>&1 | tail -n 15
+            echo "### playwright install"; python -m playwright install --with-deps chromium 2>&1 | tail -n 10
+            echo "### seed"; python scripts/seed_data.py --excel --sqlite 2>&1
+            echo "### tests"; python run_tests.py --browser chromium --tags "~@redis" 2>&1 | tail -n 150
+            echo "### versions"; pip freeze | grep -i -E "behave|playwright|allure|parse|redis|pyyaml|openpyxl"
+          } > debug.log 2>&1
+          { echo '```'; tail -c 60000 debug.log; echo '```'; } > body.md
+      - name: Post log as an issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create --title "CI debug log" --body-file body.md
