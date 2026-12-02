@@ -13,7 +13,7 @@ redis>=5.0         # Redis  (SQLite ships with Python)
 
 # Config
 PyYAML>=6.0
-python-dotenv>=1.0
+python-dotenv>=1.2.4
 
 # Code quality
 flake8>=7.0
