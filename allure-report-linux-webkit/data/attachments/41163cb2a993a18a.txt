@@ -1,6 +1,0 @@
-2026-12-02 19:23:30,024 | INFO    | uiauto.hooks | --- Scenario: Login with the "standard" user from redis -- @3.1 Redis
-2026-12-02 19:23:30,161 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 19:23:30,573 | INFO    | uiauto.data.redis | Loaded record 'users:standard' from Redis
-2026-12-02 19:23:30,609 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 19:23:31,059 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Login_with_the__standard__user_from_redis_--__3_1_Redis.webm
-2026-12-02 19:23:31,060 | INFO    | uiauto.hooks | --- Result: PASSED

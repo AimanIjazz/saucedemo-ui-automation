@@ -1,8 +1,0 @@
-2026-12-02 19:23:31,339 | INFO    | uiauto.hooks | --- Scenario: Checkout with a customer loaded from excel -- @1.1 Excel
-2026-12-02 19:23:31,413 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 19:23:31,631 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 19:23:31,943 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Fleece Jacket' to cart
-2026-12-02 19:23:32,318 | INFO    | uiauto.data.excel | Loaded 3 record(s) from sheet 'customers' in test_data.xlsx
-2026-12-02 19:23:32,318 | INFO    | uiauto.page.CheckoutInformationPage | Filling checkout form: Ali Raza, 54000
-2026-12-02 19:23:32,841 | INFO    | uiauto.hooks | Video saved: reports\artifacts\videos\chromium_Checkout_with_a_customer_loaded_from_excel_--__1_1_Excel.webm
-2026-12-02 19:23:32,841 | INFO    | uiauto.hooks | --- Result: PASSED

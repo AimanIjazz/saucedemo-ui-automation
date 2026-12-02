@@ -1,0 +1,7 @@
+2026-12-02 20:26:27,700 | INFO    | uiauto.hooks | --- Scenario: Checkout with a customer loaded from database -- @2.1 Database
+2026-12-02 20:26:27,866 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:28,131 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:28,479 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Fleece Jacket' to cart
+2026-12-02 20:26:28,937 | INFO    | uiauto.page.CheckoutInformationPage | Filling checkout form: Ayesha Khan, 75500
+2026-12-02 20:26:29,454 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Checkout_with_a_customer_loaded_from_database_--__2_1_Database.webm
+2026-12-02 20:26:29,454 | INFO    | uiauto.hooks | --- Result: PASSED

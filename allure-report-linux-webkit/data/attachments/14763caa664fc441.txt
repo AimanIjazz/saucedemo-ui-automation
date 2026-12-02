@@ -1,0 +1,5 @@
+2026-12-02 20:26:47,378 | INFO    | uiauto.hooks | --- Scenario: Find products by keyword "Sauce" -- @1.1 
+2026-12-02 20:26:47,558 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:47,724 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:48,684 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Find_products_by_keyword__Sauce__--__1_1_.webm
+2026-12-02 20:26:48,684 | INFO    | uiauto.hooks | --- Result: PASSED

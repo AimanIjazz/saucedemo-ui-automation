@@ -1,0 +1,5 @@
+2026-12-02 20:26:52,662 | INFO    | uiauto.hooks | --- Scenario: Product details match the catalogue
+2026-12-02 20:26:52,824 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:53,091 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:54,385 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Product_details_match_the_catalogue.webm
+2026-12-02 20:26:54,385 | INFO    | uiauto.hooks | --- Result: PASSED

@@ -1,5 +1,0 @@
-2026-12-02 19:23:13,094 | INFO    | uiauto.hooks | --- Scenario: Login with the "locked" user from sqlite -- @2.2 SQLite database (test_data/test_data.db)
-2026-12-02 19:23:13,287 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 19:23:13,685 | INFO    | uiauto.page.LoginPage | Logging in as 'locked_out_user'
-2026-12-02 19:23:14,032 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_Login_with_the__locked__user_from_sqlite_--__2_2_SQLite_database__test_data_test.webm
-2026-12-02 19:23:14,032 | INFO    | uiauto.hooks | --- Result: PASSED

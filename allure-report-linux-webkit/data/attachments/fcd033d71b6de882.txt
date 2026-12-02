@@ -1,5 +1,0 @@
-2026-12-02 19:23:58,961 | INFO    | uiauto.hooks | --- Scenario: Login is rejected - empty password -- @2.2 Missing fields
-2026-12-02 19:23:59,127 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 19:23:59,506 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 19:23:59,736 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Login_is_rejected_-_empty_password_--__2_2_Missing_fields.webm
-2026-12-02 19:23:59,736 | INFO    | uiauto.hooks | --- Result: PASSED

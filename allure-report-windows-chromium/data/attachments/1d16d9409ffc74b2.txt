@@ -1,0 +1,7 @@
+2026-12-02 20:25:46,951 | INFO    | uiauto.hooks | --- Scenario: Remove a product from the products page
+2026-12-02 20:25:47,006 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:25:47,211 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:25:47,460 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Onesie' to cart
+2026-12-02 20:25:47,608 | INFO    | uiauto.page.InventoryPage | Removing 'Sauce Labs Onesie' from cart (inventory page)
+2026-12-02 20:25:48,078 | INFO    | uiauto.hooks | Video saved: reports\artifacts\videos\chromium_Remove_a_product_from_the_products_page.webm
+2026-12-02 20:25:48,078 | INFO    | uiauto.hooks | --- Result: PASSED

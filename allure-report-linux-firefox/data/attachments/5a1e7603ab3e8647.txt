@@ -1,0 +1,5 @@
+2026-12-02 20:26:25,957 | INFO    | uiauto.hooks | --- Scenario: Find products by keyword "Sauce" -- @1.1 
+2026-12-02 20:26:26,124 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:26,587 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:27,039 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_Find_products_by_keyword__Sauce__--__1_1_.webm
+2026-12-02 20:26:27,039 | INFO    | uiauto.hooks | --- Result: PASSED

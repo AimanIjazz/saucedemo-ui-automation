@@ -1,0 +1,5 @@
+2026-12-02 20:26:29,666 | INFO    | uiauto.hooks | --- Scenario: Find products by keyword "Bike" -- @1.4 
+2026-12-02 20:26:29,833 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:30,138 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:30,629 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_Find_products_by_keyword__Bike__--__1_4_.webm
+2026-12-02 20:26:30,629 | INFO    | uiauto.hooks | --- Result: PASSED

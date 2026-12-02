@@ -1,0 +1,5 @@
+2026-12-02 20:26:41,072 | INFO    | uiauto.hooks | --- Scenario: Login is rejected - unknown user -- @1.2 Invalid credentials
+2026-12-02 20:26:41,110 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:41,364 | INFO    | uiauto.page.LoginPage | Logging in as 'unknown_user'
+2026-12-02 20:26:41,632 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Login_is_rejected_-_unknown_user_--__1_2_Invalid_credentials.webm
+2026-12-02 20:26:41,632 | INFO    | uiauto.hooks | --- Result: PASSED

@@ -1,0 +1,5 @@
+2026-12-02 20:26:29,728 | INFO    | uiauto.hooks | --- Scenario: Login is rejected - empty username -- @2.1 Missing fields
+2026-12-02 20:26:29,772 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:30,128 | INFO    | uiauto.page.LoginPage | Logging in as '<empty>'
+2026-12-02 20:26:30,336 | INFO    | uiauto.hooks | Video saved: reports\artifacts\videos\chromium_Login_is_rejected_-_empty_username_--__2_1_Missing_fields.webm
+2026-12-02 20:26:30,336 | INFO    | uiauto.hooks | --- Result: PASSED

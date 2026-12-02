@@ -1,0 +1,5 @@
+2026-12-02 20:26:28,685 | INFO    | uiauto.hooks | --- Scenario: Find products by keyword "jacket" -- @1.3 
+2026-12-02 20:26:28,876 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:29,174 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:29,664 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_Find_products_by_keyword__jacket__--__1_3_.webm
+2026-12-02 20:26:29,664 | INFO    | uiauto.hooks | --- Result: PASSED

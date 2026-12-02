@@ -1,0 +1,9 @@
+2026-12-02 20:26:09,796 | INFO    | uiauto.hooks | --- Scenario: Checkout with a customer loaded from redis -- @3.1 Redis
+2026-12-02 20:26:09,984 | INFO    | uiauto.data.redis | Loaded record 'users:standard' from Redis
+2026-12-02 20:26:09,985 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:10,353 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:10,652 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Fleece Jacket' to cart
+2026-12-02 20:26:11,082 | INFO    | uiauto.data.redis | Loaded record 'customers:intl' from Redis
+2026-12-02 20:26:11,082 | INFO    | uiauto.page.CheckoutInformationPage | Filling checkout form: John Doe, 10001
+2026-12-02 20:26:11,564 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_Checkout_with_a_customer_loaded_from_redis_--__3_1_Redis.webm
+2026-12-02 20:26:11,564 | INFO    | uiauto.hooks | --- Result: PASSED

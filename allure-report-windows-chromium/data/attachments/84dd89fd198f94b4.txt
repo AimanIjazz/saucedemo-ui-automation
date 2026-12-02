@@ -1,0 +1,6 @@
+2026-12-02 20:25:57,394 | INFO    | uiauto.hooks | --- Scenario: Login with the "standard" user from excel -- @1.1 Excel workbook (test_data/test_data.xlsx)
+2026-12-02 20:25:57,462 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:25:57,816 | INFO    | uiauto.data.excel | Loaded 5 record(s) from sheet 'users' in test_data.xlsx
+2026-12-02 20:25:57,857 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:25:58,197 | INFO    | uiauto.hooks | Video saved: reports\artifacts\videos\chromium_Login_with_the__standard__user_from_excel_--__1_1_Excel_workbook__test_data_test.webm
+2026-12-02 20:25:58,197 | INFO    | uiauto.hooks | --- Result: PASSED

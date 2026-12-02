@@ -1,8 +1,0 @@
-2026-12-02 19:23:06,146 | INFO    | uiauto.hooks | --- Scenario: Checkout form validation - missing postal code -- @1.3 
-2026-12-02 19:23:06,324 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 19:23:06,623 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 19:23:06,868 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Backpack' to cart
-2026-12-02 19:23:06,912 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Bike Light' to cart
-2026-12-02 19:23:07,189 | INFO    | uiauto.page.CheckoutInformationPage | Filling checkout form: Ali Raza, 
-2026-12-02 19:23:07,467 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_Checkout_form_validation_-_missing_postal_code_--__1_3_.webm
-2026-12-02 19:23:07,467 | INFO    | uiauto.hooks | --- Result: PASSED

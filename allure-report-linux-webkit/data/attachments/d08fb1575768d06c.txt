@@ -1,0 +1,6 @@
+2026-12-02 20:26:23,907 | INFO    | uiauto.hooks | --- Scenario: Login with the "invalid" user from redis -- @3.2 Redis
+2026-12-02 20:26:24,081 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:24,467 | INFO    | uiauto.data.redis | Loaded record 'users:invalid' from Redis
+2026-12-02 20:26:24,520 | INFO    | uiauto.page.LoginPage | Logging in as 'invalid_user'
+2026-12-02 20:26:24,841 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Login_with_the__invalid__user_from_redis_--__3_2_Redis.webm
+2026-12-02 20:26:24,841 | INFO    | uiauto.hooks | --- Result: PASSED

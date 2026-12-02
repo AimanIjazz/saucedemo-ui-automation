@@ -1,0 +1,6 @@
+2026-12-02 20:26:19,887 | INFO    | uiauto.hooks | --- Scenario: Sort products by Name (Z to A) -- @1.2 
+2026-12-02 20:26:19,933 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:20,131 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:20,359 | INFO    | uiauto.page.InventoryPage | Sorting products by 'Name (Z to A)'
+2026-12-02 20:26:20,762 | INFO    | uiauto.hooks | Video saved: reports\artifacts\videos\chromium_Sort_products_by_Name__Z_to_A__--__1_2_.webm
+2026-12-02 20:26:20,762 | INFO    | uiauto.hooks | --- Result: PASSED

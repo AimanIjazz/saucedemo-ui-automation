@@ -1,0 +1,5 @@
+2026-12-02 20:26:30,630 | INFO    | uiauto.hooks | --- Scenario: Product details match the catalogue
+2026-12-02 20:26:30,800 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:31,078 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:31,727 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_Product_details_match_the_catalogue.webm
+2026-12-02 20:26:31,728 | INFO    | uiauto.hooks | --- Result: PASSED

@@ -1,0 +1,7 @@
+2026-12-02 20:27:00,758 | INFO    | uiauto.hooks | --- Scenario: User can log out
+2026-12-02 20:27:00,932 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:27:01,284 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:27:01,352 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:27:01,682 | INFO    | uiauto.component.Header | Logging out
+2026-12-02 20:27:02,893 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_User_can_log_out.webm
+2026-12-02 20:27:02,894 | INFO    | uiauto.hooks | --- Result: PASSED

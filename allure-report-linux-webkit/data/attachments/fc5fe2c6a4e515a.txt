@@ -1,0 +1,5 @@
+2026-12-02 20:26:14,237 | INFO    | uiauto.hooks | --- Scenario: Login with the "standard" user from sqlite -- @2.1 SQLite database (test_data/test_data.db)
+2026-12-02 20:26:14,419 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:14,841 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:15,426 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Login_with_the__standard__user_from_sqlite_--__2_1_SQLite_database__test_data_te.webm
+2026-12-02 20:26:15,426 | INFO    | uiauto.hooks | --- Result: PASSED

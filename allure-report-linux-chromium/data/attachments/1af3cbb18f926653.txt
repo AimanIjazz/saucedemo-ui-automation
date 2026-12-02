@@ -1,5 +1,0 @@
-2026-12-02 19:23:47,771 | INFO    | uiauto.hooks | --- Scenario: Login is rejected - wrong password -- @1.3 Invalid credentials
-2026-12-02 19:23:47,810 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 19:23:48,123 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 19:23:48,404 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Login_is_rejected_-_wrong_password_--__1_3_Invalid_credentials.webm
-2026-12-02 19:23:48,404 | INFO    | uiauto.hooks | --- Result: PASSED

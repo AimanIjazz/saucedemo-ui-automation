@@ -1,0 +1,5 @@
+2026-12-02 20:26:34,972 | INFO    | uiauto.hooks | --- Scenario: Find products by keyword "T-Shirt" -- @1.2 
+2026-12-02 20:26:35,011 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:35,165 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:36,001 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Find_products_by_keyword__T-Shirt__--__1_2_.webm
+2026-12-02 20:26:36,001 | INFO    | uiauto.hooks | --- Result: PASSED

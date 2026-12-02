@@ -1,0 +1,6 @@
+2026-12-02 20:25:51,557 | INFO    | uiauto.hooks | --- Scenario: Add a single product to the cart
+2026-12-02 20:25:53,295 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:25:53,568 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:25:54,139 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Backpack' to cart
+2026-12-02 20:25:55,130 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Add_a_single_product_to_the_cart.webm
+2026-12-02 20:25:55,130 | INFO    | uiauto.hooks | --- Result: PASSED

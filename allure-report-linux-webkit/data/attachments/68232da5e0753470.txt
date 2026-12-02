@@ -1,8 +1,0 @@
-2026-12-02 19:23:18,884 | INFO    | uiauto.hooks | --- Scenario: Checkout form validation - all fields empty -- @1.4 
-2026-12-02 19:23:19,031 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 19:23:19,197 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 19:23:19,477 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Backpack' to cart
-2026-12-02 19:23:19,521 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Bike Light' to cart
-2026-12-02 19:23:19,823 | INFO    | uiauto.page.CheckoutInformationPage | Filling checkout form:  , 
-2026-12-02 19:23:20,144 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Checkout_form_validation_-_all_fields_empty_--__1_4_.webm
-2026-12-02 19:23:20,145 | INFO    | uiauto.hooks | --- Result: PASSED

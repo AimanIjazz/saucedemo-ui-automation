@@ -1,0 +1,6 @@
+2026-12-02 20:26:21,672 | INFO    | uiauto.hooks | --- Scenario: Sort products by Price (high to low) -- @1.4 
+2026-12-02 20:26:21,714 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:21,907 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:22,125 | INFO    | uiauto.page.InventoryPage | Sorting products by 'Price (high to low)'
+2026-12-02 20:26:22,468 | INFO    | uiauto.hooks | Video saved: reports\artifacts\videos\chromium_Sort_products_by_Price__high_to_low__--__1_4_.webm
+2026-12-02 20:26:22,468 | INFO    | uiauto.hooks | --- Result: PASSED

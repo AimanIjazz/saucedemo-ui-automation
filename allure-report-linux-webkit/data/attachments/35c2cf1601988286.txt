@@ -1,0 +1,5 @@
+2026-12-02 20:26:59,948 | INFO    | uiauto.hooks | --- Scenario: Login is rejected - both fields empty -- @2.3 Missing fields
+2026-12-02 20:27:00,124 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:27:00,444 | INFO    | uiauto.page.LoginPage | Logging in as '<empty>'
+2026-12-02 20:27:00,756 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Login_is_rejected_-_both_fields_empty_--__2_3_Missing_fields.webm
+2026-12-02 20:27:00,756 | INFO    | uiauto.hooks | --- Result: PASSED

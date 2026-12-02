@@ -1,0 +1,5 @@
+2026-12-02 20:26:42,796 | INFO    | uiauto.hooks | --- Scenario: Login is rejected - empty password -- @2.2 Missing fields
+2026-12-02 20:26:42,834 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:43,083 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:43,345 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Login_is_rejected_-_empty_password_--__2_2_Missing_fields.webm
+2026-12-02 20:26:43,345 | INFO    | uiauto.hooks | --- Result: PASSED

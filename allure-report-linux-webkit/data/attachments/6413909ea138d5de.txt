@@ -1,0 +1,8 @@
+2026-12-02 20:26:01,621 | INFO    | uiauto.hooks | --- Scenario: Complete an order end-to-end
+2026-12-02 20:26:01,807 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 20:26:02,105 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
+2026-12-02 20:26:02,381 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Backpack' to cart
+2026-12-02 20:26:02,442 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Bike Light' to cart
+2026-12-02 20:26:02,845 | INFO    | uiauto.page.CheckoutInformationPage | Filling checkout form: Ali Raza, 54000
+2026-12-02 20:26:04,215 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Complete_an_order_end-to-end.webm
+2026-12-02 20:26:04,216 | INFO    | uiauto.hooks | --- Result: PASSED
