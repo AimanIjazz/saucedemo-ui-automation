@@ -1,5 +1,5 @@
 # UI automation
-playwright>=1.45
+playwright>=1.65.2
 
 # BDD (Gherkin) runner
 behave>=1.2.6,<1.4
