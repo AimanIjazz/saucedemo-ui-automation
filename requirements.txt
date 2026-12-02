@@ -9,7 +9,7 @@ allure-behave>=2.13
 
 # Test data sources
 openpyxl>=3.1      # Excel
-redis>=5.0         # Redis  (SQLite ships with Python)
+redis>=8.2.0         # Redis  (SQLite ships with Python)
 
 # Config
 PyYAML>=6.0
