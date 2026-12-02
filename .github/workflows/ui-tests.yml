@@ -1,0 +1,139 @@
+name: UI Tests
+
+# Runs on every pull request, on every merge (push) into main/develop,
+# and manually from the Actions tab.
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+    inputs:
+      tags:
+        description: "behave tag filter (e.g. @smoke). Leave empty to run everything."
+        required: false
+        default: ""
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  PYTHON_VERSION: "3.12"
+  TAGS: ${{ github.event.inputs.tags }}
+
+jobs:
+  # ------------------------------------------------------------------ 1. static checks
+  lint:
+    name: Lint & dry-run
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: flake8
+        run: flake8 .
+      - name: behave dry-run (fails on undefined / ambiguous steps)
+        run: python -m behave --dry-run --format=progress --no-summary
+
+  # ------------------------------------------------------------------ 2. Linux: all browsers + Redis
+  ui-tests-linux:
+    name: Linux - ${{ matrix.browser }}
+    needs: lint
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    services:
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: >-
+          --health-cmd "redis-cli ping" --health-interval 5s
+          --health-timeout 3s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps ${{ matrix.browser }}
+      - name: Seed test data (Excel, SQLite, Redis)
+        run: python scripts/seed_data.py --all
+      - name: Run tests
+        run: |
+          if [ -n "$TAGS" ]; then
+            python run_tests.py --browser ${{ matrix.browser }} --tags "$TAGS"
+          else
+            python run_tests.py --browser ${{ matrix.browser }}
+          fi
+      - name: Generate Allure report
+        if: always()
+        uses: ./.github/actions/allure-report
+        with:
+          name: linux-${{ matrix.browser }}
+
+  # ------------------------------------------------------------------ 3. Windows: cross-platform check
+  ui-tests-windows:
+    name: Windows - chromium
+    needs: lint
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install chromium
+      - name: Seed test data (Excel, SQLite)
+        run: python scripts/seed_data.py --excel --sqlite
+      # GitHub service containers are Linux-only, so Redis-backed examples are excluded here.
+      - name: Run tests (without @redis)
+        run: python run_tests.py --browser chromium --tags "~@redis"
+      - name: Generate Allure report
+        if: always()
+        uses: ./.github/actions/allure-report
+        with:
+          name: windows-chromium
+
+  # ------------------------------------------------------------------ 4. publish reports (main only)
+  publish-report:
+    name: Publish Allure reports to GitHub Pages
+    needs: [ui-tests-linux, ui-tests-windows]
+    if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: allure-report-*
+          path: site
+      - name: Build index page
+        run: |
+          cd site
+          {
+            echo '<!doctype html><html><head><meta charset="utf-8"><title>Allure reports</title>'
+            echo '<style>body{font-family:sans-serif;max-width:640px;margin:40px auto}a{display:block;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;text-decoration:none}</style>'
+            echo "</head><body><h1>UI test reports</h1><p>Commit ${GITHUB_SHA::7} - run #${GITHUB_RUN_NUMBER}</p>"
+            for d in */; do d=${d%/}; echo "<a href=\"$d/index.html\">${d#allure-report-}</a>"; done
+            echo '</body></html>'
+          } > index.html
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          publish_branch: gh-pages

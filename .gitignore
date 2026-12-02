@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Test output
+reports/
+allure-results/
+allure-report/
+
+# Generated test data (rebuilt from seed.sql automatically)
+test_data/*.db
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

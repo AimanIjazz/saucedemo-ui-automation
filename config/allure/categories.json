@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Product defects (assertion failed)",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*(AssertionError|Expected|Locator expected).*"
+  },
+  {
+    "name": "Timeouts / element not found",
+    "matchedStatuses": ["broken", "failed"],
+    "messageRegex": ".*(Timeout|TimeoutError|waiting for).*"
+  },
+  {
+    "name": "Test data source problems",
+    "matchedStatuses": ["broken", "failed"],
+    "messageRegex": ".*(DataNotFoundError|DataSourceUnavailableError|DataSourceError).*"
+  },
+  {
+    "name": "Test defects (broken code)",
+    "matchedStatuses": ["broken"]
+  }
+]

@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Framework configuration
+#
+# Precedence (highest wins):
+#   1. behave userdata      ->  behave -D browser=firefox -D headless=false
+#   2. environment variables ->  BROWSER=firefox HEADLESS=false
+#   3. environments.<env>    (selected with TEST_ENV / -D env=...)
+#   4. defaults              (below)
+# ---------------------------------------------------------------------------
+default_env: qa
+
+defaults:
+  base_url: https://www.saucedemo.com
+  browser: chromium          # chromium | firefox | webkit | chrome | msedge
+  headless: true
+  slow_mo: 0                 # ms delay between actions (useful for demos)
+  timeout_ms: 10000          # default Playwright action/assertion timeout
+  viewport:
+    width: 1366
+    height: 768
+  trace_on_failure: true     # save a Playwright trace .zip when a scenario fails
+  allure_results_dir: reports/allure-results
+
+  data:
+    excel_path: test_data/test_data.xlsx
+    sqlite_path: test_data/test_data.db
+    sqlite_seed: test_data/seed.sql
+    master_data: test_data/master_data.json
+    redis:
+      host: localhost
+      port: 6379
+      db: 0
+      auto_seed: true        # seed Redis from master_data.json if keys are missing
+
+environments:
+  qa:
+    base_url: https://www.saucedemo.com
+  staging:
+    base_url: https://www.saucedemo.com
+    timeout_ms: 15000

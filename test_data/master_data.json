@@ -1,0 +1,14 @@
+{
+  "users": [
+    {"key": "standard",    "username": "standard_user",           "password": "secret_sauce", "expected": "success", "description": "Valid, fully working account"},
+    {"key": "locked",      "username": "locked_out_user",         "password": "secret_sauce", "expected": "Epic sadface: Sorry, this user has been locked out.", "description": "Account blocked by the shop"},
+    {"key": "invalid",     "username": "invalid_user",            "password": "wrong_password", "expected": "Epic sadface: Username and password do not match any user in this service", "description": "Unknown credentials"},
+    {"key": "performance", "username": "performance_glitch_user", "password": "secret_sauce", "expected": "success", "description": "Valid account with slow responses"},
+    {"key": "problem",     "username": "problem_user",            "password": "secret_sauce", "expected": "success", "description": "Valid account with UI bugs"}
+  ],
+  "customers": [
+    {"key": "default", "first_name": "Ali",    "last_name": "Raza", "postal_code": "54000"},
+    {"key": "karachi", "first_name": "Ayesha", "last_name": "Khan", "postal_code": "75500"},
+    {"key": "intl",    "first_name": "John",   "last_name": "Doe",  "postal_code": "10001"}
+  ]
+}

@@ -1,0 +1,19 @@
+# UI automation
+playwright>=1.45
+
+# BDD (Gherkin) runner
+behave>=1.2.6,<1.4
+
+# Reporting
+allure-behave>=2.13
+
+# Test data sources
+openpyxl>=3.1      # Excel
+redis>=5.0         # Redis  (SQLite ships with Python)
+
+# Config
+PyYAML>=6.0
+python-dotenv>=1.0
+
+# Code quality
+flake8>=7.0
