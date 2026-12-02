@@ -1,7 +1,0 @@
-2026-12-02 16:41:17,725 | INFO    | uiauto.hooks | --- Scenario: User can log out
-2026-12-02 16:41:18,013 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 16:41:18,400 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 16:41:18,550 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 16:41:18,849 | INFO    | uiauto.component.Header | Logging out
-2026-12-02 16:41:20,057 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/firefox_User_can_log_out.webm
-2026-12-02 16:41:20,057 | INFO    | uiauto.hooks | --- Result: PASSED

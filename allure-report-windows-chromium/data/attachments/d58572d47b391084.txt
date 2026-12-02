@@ -1,8 +1,0 @@
-2026-12-02 16:40:20,335 | INFO    | uiauto.hooks | --- Scenario: Checkout form validation - missing last name -- @1.2 
-2026-12-02 16:40:20,405 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 16:40:20,604 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 16:40:20,947 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Backpack' to cart
-2026-12-02 16:40:20,983 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Bike Light' to cart
-2026-12-02 16:40:21,392 | INFO    | uiauto.page.CheckoutInformationPage | Filling checkout form: Ali , 54000
-2026-12-02 16:40:21,998 | INFO    | uiauto.hooks | Video saved: reports\artifacts\videos\chromium_Checkout_form_validation_-_missing_last_name_--__1_2_.webm
-2026-12-02 16:40:21,998 | INFO    | uiauto.hooks | --- Result: PASSED

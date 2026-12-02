@@ -1,7 +1,0 @@
-2026-12-02 16:41:06,084 | INFO    | uiauto.hooks | --- Scenario: User can log out
-2026-12-02 16:41:06,146 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 16:41:06,488 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 16:41:06,542 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 16:41:06,838 | INFO    | uiauto.component.Header | Logging out
-2026-12-02 16:41:08,148 | INFO    | uiauto.hooks | Video saved: reports\artifacts\videos\chromium_User_can_log_out.webm
-2026-12-02 16:41:08,149 | INFO    | uiauto.hooks | --- Result: PASSED

@@ -1,6 +1,0 @@
-2026-12-02 16:40:17,509 | INFO    | uiauto.hooks | --- Scenario: Login with the "problem" user from redis -- @3.3 Redis
-2026-12-02 16:40:17,547 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 16:40:17,793 | INFO    | uiauto.data.redis | Loaded record 'users:problem' from Redis
-2026-12-02 16:40:17,838 | INFO    | uiauto.page.LoginPage | Logging in as 'problem_user'
-2026-12-02 16:40:18,163 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Login_with_the__problem__user_from_redis_--__3_3_Redis.webm
-2026-12-02 16:40:18,163 | INFO    | uiauto.hooks | --- Result: PASSED

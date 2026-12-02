@@ -1,6 +1,0 @@
-2026-12-02 16:40:16,062 | INFO    | uiauto.hooks | --- Scenario: Login with the "standard" user from redis -- @3.1 Redis
-2026-12-02 16:40:16,099 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 16:40:16,401 | INFO    | uiauto.data.redis | Loaded record 'users:standard' from Redis
-2026-12-02 16:40:16,439 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 16:40:16,928 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Login_with_the__standard__user_from_redis_--__3_1_Redis.webm
-2026-12-02 16:40:16,928 | INFO    | uiauto.hooks | --- Result: PASSED

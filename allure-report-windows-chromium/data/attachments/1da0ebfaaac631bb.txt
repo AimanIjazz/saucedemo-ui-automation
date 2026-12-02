@@ -1,0 +1,5 @@
+2026-12-02 19:23:22,283 | INFO    | uiauto.hooks | --- Scenario: Login with the "invalid" user from excel -- @1.3 Excel workbook (test_data/test_data.xlsx)
+2026-12-02 19:23:22,348 | INFO    | uiauto.page.LoginPage | Opening /
+2026-12-02 19:23:22,792 | INFO    | uiauto.page.LoginPage | Logging in as 'invalid_user'
+2026-12-02 19:23:23,096 | INFO    | uiauto.hooks | Video saved: reports\artifacts\videos\chromium_Login_with_the__invalid__user_from_excel_--__1_3_Excel_workbook__test_data_test_.webm
+2026-12-02 19:23:23,096 | INFO    | uiauto.hooks | --- Result: PASSED

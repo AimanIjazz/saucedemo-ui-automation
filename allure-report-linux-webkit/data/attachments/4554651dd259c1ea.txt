@@ -1,8 +1,0 @@
-2026-12-02 16:40:38,325 | INFO    | uiauto.hooks | --- Scenario: Add several products and review the cart
-2026-12-02 16:40:38,449 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 16:40:38,635 | INFO    | uiauto.page.LoginPage | Logging in as 'standard_user'
-2026-12-02 16:40:38,887 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Backpack' to cart
-2026-12-02 16:40:38,946 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Bike Light' to cart
-2026-12-02 16:40:38,988 | INFO    | uiauto.page.InventoryPage | Adding 'Sauce Labs Bolt T-Shirt' to cart
-2026-12-02 16:40:39,609 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/webkit_Add_several_products_and_review_the_cart.webm
-2026-12-02 16:40:39,609 | INFO    | uiauto.hooks | --- Result: PASSED

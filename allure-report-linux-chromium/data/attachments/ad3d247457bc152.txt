@@ -1,5 +1,0 @@
-2026-12-02 16:40:08,145 | INFO    | uiauto.hooks | --- Scenario: Login with the "locked" user from excel -- @1.2 Excel workbook (test_data/test_data.xlsx)
-2026-12-02 16:40:08,179 | INFO    | uiauto.page.LoginPage | Opening /
-2026-12-02 16:40:08,436 | INFO    | uiauto.page.LoginPage | Logging in as 'locked_out_user'
-2026-12-02 16:40:08,659 | INFO    | uiauto.hooks | Video saved: reports/artifacts/videos/chromium_Login_with_the__locked__user_from_excel_--__1_2_Excel_workbook__test_data_test_d.webm
-2026-12-02 16:40:08,659 | INFO    | uiauto.hooks | --- Result: PASSED
