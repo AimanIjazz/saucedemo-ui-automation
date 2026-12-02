@@ -8,8 +8,7 @@ venv/
 # Test output
 reports/
 allure-results/
-allure-report/
-
+/allure-report/
 # Generated test data (rebuilt from seed.sql automatically)
 test_data/*.db
 
